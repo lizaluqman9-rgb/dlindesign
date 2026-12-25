@@ -56,55 +56,33 @@
   },
   {
    "id": "p3",
-   "name": "سەبەتەی گوڵ",
-   "desc": "سەبەتەیەکی دەستکرد پڕ لە گوڵ و مرواری. ڕێک بۆ ناوەڕاستی مێز و بۆنە تایبەتەکان.",
+   "name": "سەبەتەی چوکلێت",
+   "desc": "سەبەتەیەکی بە گوڵ ڕازاوە ، کارتی بۆنەو ئاهەنگەکان دیزاین لەسەر خواستی کەسەکە ئامادە دەکرێت.",
    "price": 45000,
    "cat": "decor",
-   "images": [],
-   "sizes": [
-    {
-     "label": "مامناوەند",
-     "extra": 0
-    },
-    {
-     "label": "گەورە",
-     "extra": 20000
-    }
+   "images": [
+    "img/p3-my3aoqrk-0.jpg"
    ],
-   "colors": [
-    {
-     "name": "ڕۆزی نەرم",
-     "hex": "#D9A9A0"
-    },
-    {
-     "name": "شەمپانیا",
-     "hex": "#D8BE8E"
-    }
-   ],
+   "sizes": [],
+   "colors": [],
    "available": true,
    "best": false,
    "gift": true
   },
   {
    "id": "p4",
-   "name": "گوڵی تاک لە بۆکسدا",
-   "desc": "گوڵێکی تاکی دەستکرد لە بۆکسێکی جوان. دیارییەکی سادە و ئەلیگانت.",
-   "price": 18000,
-   "cat": "gift",
-   "images": [],
+   "name": "گوڵی مرواری",
+   "desc": "گوڵی دەستکرد بە مرواری بۆ سەر جلی کوردی.",
+   "price": 15000,
+   "cat": "flower",
+   "images": [
+    "img/p4-my3aotax-0.jpg"
+   ],
    "sizes": [],
    "colors": [
     {
-     "name": "سووری قووڵ",
-     "hex": "#B24A5A"
-    },
-    {
-     "name": "ڕۆزی نەرم",
-     "hex": "#E8B4B8"
-    },
-    {
      "name": "سپی",
-     "hex": "#F4EBDD"
+     "hex": "#f4ebdd"
     }
    ],
    "available": true,
@@ -113,57 +91,34 @@
   },
   {
    "id": "p5",
-   "name": "مۆمدانی ڕازاوە بە گوڵ",
-   "desc": "مۆمدانێکی ڕازاوە بە گوڵ و مرواری بۆ مێز و دیکۆری ماڵ.",
+   "name": "گوڵی دەستکرد",
+   "desc": "بۆ بووک و دەرچوانی زانکۆ .",
    "price": 25000,
-   "cat": "decor",
-   "images": [],
-   "sizes": [],
-   "colors": [
-    {
-     "name": "عاجی",
-     "hex": "#EADFCB"
-    },
-    {
-     "name": "ڕۆزی نەرم",
-     "hex": "#D9A9A0"
-    }
+   "cat": "flower",
+   "images": [
+    "img/p5-my3aov4e-0.jpg",
+    "img/p5-my3aoxq5-1.jpg"
    ],
+   "sizes": [],
+   "colors": [],
    "available": true,
    "best": false,
    "gift": false
   },
   {
    "id": "p6",
-   "name": "بۆکسی دیاریی گوڵ",
-   "desc": "بۆکسێکی دیاری ڕازاوە بە گوڵی دەستکرد، ئامادە بۆ پێشکەشکردن لە هەموو بۆنەیەکدا.",
-   "price": 55000,
-   "cat": "gift",
-   "images": [],
-   "sizes": [
-    {
-     "label": "بچووک",
-     "extra": 0
-    },
-    {
-     "label": "گەورە",
-     "extra": 25000
-    }
+   "name": "گوڵی دەرگا",
+   "desc": "دەرگای ژوورەکەت بەم گوڵانە بڕازێنەوە.",
+   "price": 5000,
+   "cat": "flower",
+   "images": [
+    "img/p6-my3aozmc-0.jpg",
+    "img/p6-my3ap3qp-1.jpg",
+    "img/p6-my3ap7g3-2.jpg",
+    "img/p6-my3apa4v-3.jpg"
    ],
-   "colors": [
-    {
-     "name": "ڕۆزی نەرم",
-     "hex": "#D9A9A0"
-    },
-    {
-     "name": "شەمپانیا",
-     "hex": "#D8BE8E"
-    },
-    {
-     "name": "سپی",
-     "hex": "#F4EBDD"
-    }
-   ],
+   "sizes": [],
+   "colors": [],
    "available": true,
    "best": true,
    "gift": true
